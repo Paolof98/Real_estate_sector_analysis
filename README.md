@@ -66,7 +66,6 @@ Hence, the real estate sector is predicted to be increasing, taking into account
 The scenario analysis examines how alternative macroeconomic conditions could affect XLRE prices, using an ARIMA model with interest rates, GDP growth, inflation, exchange rates and the broader equity market as explanatory variables. The reproduced forecasts suggest that: 
 
 * an interest-rate cut would have a relatively small positive effect on XLRE, consistent with lower borrowing costs and discount rates supporting real estate valuations.
-* Counterintuitively, the stagflation scenario also produces a slightly higher forecast than the baseline, reflecting the estimated positive inflation coefficient and negative GDP-growth coefficient, which outweigh the adverse effect of higher interest rates. However, these differences are small and statistically uncertain.
-* Furthermore, the scenarios hold broader equity-market conditions constant, potentially understating the negative effects of stagflation on real estate equities.
+* Counterintuitively, the stagflation scenario also produces a slightly higher forecast than the baseline, reflecting the estimated positive inflation coefficient and negative GDP-growth coefficient, which outweigh the adverse effect of higher interest rates. However, these differences are small and statistically uncertain. Furthermore, the scenarios hold broader equity-market conditions constant, potentially understating the negative effects of stagflation on real estate equities.
 
 The results should therefore be interpreted as conditional sensitivity analyses rather than definitive predictions, highlighting the importance of model specification and the assumptions underlying macroeconomic scenarios.
